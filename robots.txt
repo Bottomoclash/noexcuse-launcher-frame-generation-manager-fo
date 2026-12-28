@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bottomoclash.github.io/noexcuse-launcher-frame-generation-manager-fo/sitemap.xml
